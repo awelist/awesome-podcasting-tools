@@ -38,6 +38,7 @@
 - **[GarageBand](https://www.apple.com/mac/garageband/)** - A beginner-friendly audio editor for Mac users.
 - **[Reaper](https://www.reaper.fm/)** - A versatile digital audio workstation for recording and editing.
 - **[Hindenburg Journalist](https://hindenburg.com/)** - A podcasting-specific audio editing tool.
+- **[Background Noise Remover](https://backgroundnoiseremover.co/)** - Browser-based speech noise and 50/60Hz hum remover for audio and video recordings with a loudness-matched 30-second preview.
 
 ## Podcast Hosting Platforms
 
