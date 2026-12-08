@@ -54,6 +54,7 @@
 - **[Buffer](https://buffer.com/)** - Schedule social media posts to promote your podcast.
 - **[Aweber](https://www.aweber.com/)** - An email marketing platform for engaging your audience.
 - **[Linktree](https://linktr.ee/)** - Share all your podcast links in one place.
+- [Kling AI](https://kling.ai) — Generative AI video and motion-control platform with an official OAuth 2.1 MCP server for creating video podcast promos, audiograms, and 9:16 social clips.
 
 ## Analytics and Tracking
 
