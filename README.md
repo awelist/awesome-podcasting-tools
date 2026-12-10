@@ -39,6 +39,8 @@
 - **[Reaper](https://www.reaper.fm/)** - A versatile digital audio workstation for recording and editing.
 - **[Hindenburg Journalist](https://hindenburg.com/)** - A podcasting-specific audio editing tool.
 
+- **[SCloudConverter](https://scloudconverter.com)** - Free browser-based audio converter for SoundCloud tracks and playlists to MP3, M4A, or WAV with ID3 tags and cover art, no account required.
+
 ## Podcast Hosting Platforms
 
 - **[Buzzsprout](https://www.buzzsprout.com/)** - An easy-to-use podcast hosting platform with analytics.
