@@ -46,6 +46,7 @@
 - **[Libsyn](https://libsyn.com/)** - One of the oldest and most popular podcast hosting platforms.
 - **[Podbean](https://www.podbean.com/)** - Hosting and monetization tools for podcasters.
 - **[Transistor](https://transistor.fm/)** - A platform for hosting and distributing podcasts.
+- **[Listenbox](https://listenbox.app/)** - Audio and video podcast hosting for YouTube creators and podcast teams, with show websites, adaptive HLS video, analytics, API, and an open-source CLI.
 
 ## Promotion and Marketing Tools
 
