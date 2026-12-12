@@ -44,6 +44,7 @@
 - **[Buzzsprout](https://www.buzzsprout.com/)** - An easy-to-use podcast hosting platform with analytics.
 - **[Anchor](https://anchor.fm/)** - A free podcast hosting platform with built-in recording tools.
 - **[Libsyn](https://libsyn.com/)** - One of the oldest and most popular podcast hosting platforms.
+- **[Listenbox](https://listenbox.app/)** - Audio and video podcast hosting with YouTube sync, show websites, analytics, API, and open-source CLI.
 - **[Podbean](https://www.podbean.com/)** - Hosting and monetization tools for podcasters.
 - **[Transistor](https://transistor.fm/)** - A platform for hosting and distributing podcasts.
 
