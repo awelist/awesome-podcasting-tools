@@ -38,6 +38,7 @@
 - **[GarageBand](https://www.apple.com/mac/garageband/)** - A beginner-friendly audio editor for Mac users.
 - **[Reaper](https://www.reaper.fm/)** - A versatile digital audio workstation for recording and editing.
 - **[Hindenburg Journalist](https://hindenburg.com/)** - A podcasting-specific audio editing tool.
+- **[SoundTestHQ](https://soundtesthq.com/)** - Free browser Web Audio check for headphone polarity, stereo L/R wiring, A/V lip-sync timing, and local WAV/MP3 clipping.
 
 ## Podcast Hosting Platforms
 
