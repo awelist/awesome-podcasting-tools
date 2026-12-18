@@ -38,6 +38,7 @@
 - **[GarageBand](https://www.apple.com/mac/garageband/)** - A beginner-friendly audio editor for Mac users.
 - **[Reaper](https://www.reaper.fm/)** - A versatile digital audio workstation for recording and editing.
 - **[Hindenburg Journalist](https://hindenburg.com/)** - A podcasting-specific audio editing tool.
+- **[PodWrangle](https://podwrangle.com/)** – Free browser-based recorder, trimmer, joiner, noise remover and audio converters; files are processed on the device, not uploaded.
 
 ## Podcast Hosting Platforms
 
