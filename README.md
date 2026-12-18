@@ -50,6 +50,7 @@
 ## Promotion and Marketing Tools
 
 - **[Canva](https://www.canva.com/)** - Create podcast cover art and promotional graphics.
+- **[Caption Proof](https://proofwork-desk.pages.dev/captions/)** - Review guest name corrections cue by cue in SRT captions for podcast clips while keeping the original timing.
 - **[Headliner](https://www.headliner.app/)** - Create audiograms and shareable video clips from your episodes.
 - **[Buffer](https://buffer.com/)** - Schedule social media posts to promote your podcast.
 - **[Aweber](https://www.aweber.com/)** - An email marketing platform for engaging your audience.
