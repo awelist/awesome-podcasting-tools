@@ -46,6 +46,7 @@
 - **[Libsyn](https://libsyn.com/)** - One of the oldest and most popular podcast hosting platforms.
 - **[Podbean](https://www.podbean.com/)** - Hosting and monetization tools for podcasters.
 - **[Transistor](https://transistor.fm/)** - A platform for hosting and distributing podcasts.
+- **[Prosper Social](https://prosper-social.com/)** - A creator platform with podcast hosting, a public RSS feed, and paid or free episodes.
 
 ## Promotion and Marketing Tools
 
