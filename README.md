@@ -86,6 +86,7 @@
 - **[Castopod](https://castopod.org/)** - Open-source podcast hosting software.
 - **[Podlove](https://podlove.org/)** - Tools for podcast publishing and analytics.
 - **[RSSHub](https://docs.rsshub.app/en/)** - Open-source tools for creating RSS feeds for podcasts.
+- **[AudioSmith](https://actnow.dev/audiosmith)** - Free, open-source native macOS studio for offline text-to-speech, voice design, and voice cloning on Apple Silicon.
 
 ## Educational Resources
 
