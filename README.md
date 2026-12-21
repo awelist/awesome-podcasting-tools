@@ -38,6 +38,7 @@
 - **[GarageBand](https://www.apple.com/mac/garageband/)** - A beginner-friendly audio editor for Mac users.
 - **[Reaper](https://www.reaper.fm/)** - A versatile digital audio workstation for recording and editing.
 - **[Hindenburg Journalist](https://hindenburg.com/)** - A podcasting-specific audio editing tool.
+- **[WordCut](https://zzgtylor.github.io/WordCut/)** - Browser editor for cutting spoken audio from a transcript and exporting retimed captions.
 
 ## Podcast Hosting Platforms
 
