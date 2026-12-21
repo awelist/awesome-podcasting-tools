@@ -84,6 +84,7 @@
 - **[Audacity](https://www.audacityteam.org/)** - Open-source audio editing software.
 - **[Ardour](https://ardour.org/)** - A powerful open-source digital audio workstation.
 - **[Castopod](https://castopod.org/)** - Open-source podcast hosting software.
+- **[Podcast Preflight Starter](https://github.com/dodamyofficial/podcast-preflight)** - Free MIT-licensed Python CLI that checks 10 core podcast RSS feed rules: XML, iTunes namespace, show metadata, enclosures and episode GUIDs.
 - **[Podlove](https://podlove.org/)** - Tools for podcast publishing and analytics.
 - **[RSSHub](https://docs.rsshub.app/en/)** - Open-source tools for creating RSS feeds for podcasts.
 
