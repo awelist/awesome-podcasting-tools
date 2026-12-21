@@ -38,6 +38,7 @@
 - **[GarageBand](https://www.apple.com/mac/garageband/)** - A beginner-friendly audio editor for Mac users.
 - **[Reaper](https://www.reaper.fm/)** - A versatile digital audio workstation for recording and editing.
 - **[Hindenburg Journalist](https://hindenburg.com/)** - A podcasting-specific audio editing tool.
+- **[Fish MCP](https://github.com/AceDataCloud/FishMCP)** - Synthesises podcast inserts from approved script text and retrieves audio by task ID through the metered Ace Data Cloud API.
 
 ## Podcast Hosting Platforms
 
