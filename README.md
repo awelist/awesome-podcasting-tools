@@ -27,6 +27,7 @@
 
 ## General Resources
 
+- **[B2B Influencers](https://b2binfluencer.marketing/podcasts/)** - Find business podcasts by topic and see which brands sponsored past episodes.
 - **[What is Podcasting?](https://en.wikipedia.org/wiki/Podcast)** - An overview of podcasting and its history.
 - **[The Podcast Host](https://www.thepodcasthost.com/)** - Tips, tools, and tutorials for starting a podcast.
 - **[Podnews](https://podnews.net/)** - Daily news and updates from the podcasting world.
