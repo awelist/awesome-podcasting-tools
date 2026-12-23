@@ -83,6 +83,7 @@
 
 - **[Audacity](https://www.audacityteam.org/)** - Open-source audio editing software.
 - **[Ardour](https://ardour.org/)** - A powerful open-source digital audio workstation.
+- **[AudioSmith](https://actnow.dev/audiosmith)** - Free, open-source Mac app for text to speech, voice cloning, and dubbing that runs offline.
 - **[Castopod](https://castopod.org/)** - Open-source podcast hosting software.
 - **[Podlove](https://podlove.org/)** - Tools for podcast publishing and analytics.
 - **[RSSHub](https://docs.rsshub.app/en/)** - Open-source tools for creating RSS feeds for podcasts.
