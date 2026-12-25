@@ -38,6 +38,7 @@
 - **[GarageBand](https://www.apple.com/mac/garageband/)** - A beginner-friendly audio editor for Mac users.
 - **[Reaper](https://www.reaper.fm/)** - A versatile digital audio workstation for recording and editing.
 - **[Hindenburg Journalist](https://hindenburg.com/)** - A podcasting-specific audio editing tool.
+- **[VoceText MP3 to SRT](https://vocetext.com/mp3-to-srt)** - Browser-first podcast audio-to-text and watermark-free UTF-8 SRT/VTT subtitle generator with local Ogg/Opus compression (no fixed MB cap, 20 languages, free guest tier).
 
 ## Podcast Hosting Platforms
 
