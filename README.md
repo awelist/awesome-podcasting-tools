@@ -27,6 +27,7 @@
 
 ## General Resources
 
+- **[Cotton for Podcasters](https://www.heycotton.app/for/podcasters)** - AI assistant for podcast hosts and producers that helps with guest research, on-call questions, and show notes.
 - **[What is Podcasting?](https://en.wikipedia.org/wiki/Podcast)** - An overview of podcasting and its history.
 - **[The Podcast Host](https://www.thepodcasthost.com/)** - Tips, tools, and tutorials for starting a podcast.
 - **[Podnews](https://podnews.net/)** - Daily news and updates from the podcasting world.
