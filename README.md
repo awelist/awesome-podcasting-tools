@@ -84,6 +84,7 @@
 - **[Audacity](https://www.audacityteam.org/)** - Open-source audio editing software.
 - **[Ardour](https://ardour.org/)** - A powerful open-source digital audio workstation.
 - **[Castopod](https://castopod.org/)** - Open-source podcast hosting software.
+- **[FireVoice](https://github.com/fabwaseem/firevoice)** - Open-source local voice studio with multi-speaker text to speech and SRT captions.
 - **[Podlove](https://podlove.org/)** - Tools for podcast publishing and analytics.
 - **[RSSHub](https://docs.rsshub.app/en/)** - Open-source tools for creating RSS feeds for podcasts.
 
