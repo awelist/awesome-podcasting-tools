@@ -54,6 +54,7 @@
 - **[Buffer](https://buffer.com/)** - Schedule social media posts to promote your podcast.
 - **[Aweber](https://www.aweber.com/)** - An email marketing platform for engaging your audience.
 - **[Linktree](https://linktr.ee/)** - Share all your podcast links in one place.
+- **[PodCrate](https://podcrate.ai)** - AI post-production tool that turns a podcast episode into show notes, timestamped chapters, title ideas, a full transcript, and captioned short clips.
 
 ## Analytics and Tracking
 
