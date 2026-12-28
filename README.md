@@ -38,6 +38,7 @@
 - **[GarageBand](https://www.apple.com/mac/garageband/)** - A beginner-friendly audio editor for Mac users.
 - **[Reaper](https://www.reaper.fm/)** - A versatile digital audio workstation for recording and editing.
 - **[Hindenburg Journalist](https://hindenburg.com/)** - A podcasting-specific audio editing tool.
+- **[Chroma Audio Mix Doctor](https://haidood.github.io/chroma-release/tools/mix-doctor/)** - Free browser-based audio loudness analyzer measuring ITU-R BS.1770 LUFS, 4x True Peak, Crest Factor, and mono phase correlation locally with zero file uploads.
 
 ## Podcast Hosting Platforms
 
