@@ -38,6 +38,7 @@
 - **[GarageBand](https://www.apple.com/mac/garageband/)** - A beginner-friendly audio editor for Mac users.
 - **[Reaper](https://www.reaper.fm/)** - A versatile digital audio workstation for recording and editing.
 - **[Hindenburg Journalist](https://hindenburg.com/)** - A podcasting-specific audio editing tool.
+- **[TranscribeFile](https://transcribefile.com/podcast-transcription/)** - Free browser-based podcast transcription with Whisper; exports TXT, DOCX, SRT or VTT and the audio never leaves your device.
 
 ## Podcast Hosting Platforms
 
