@@ -34,6 +34,7 @@
 - **[GarageBand](https://www.apple.com/mac/garageband/)** - A beginner-friendly audio editor for Mac users.
 - **[Reaper](https://www.reaper.fm/)** - A versatile digital audio workstation for recording and editing.
 - **[Hindenburg Journalist](https://hindenburg.com/)** - A podcasting-specific audio editing tool.
+- [PodWrangle](https://podwrangle.com/) - Free browser-based podcast tools for recording, waveform trimming, noise removal, Whisper transcription, audio joining, and audio/video conversion, with local file processing and no account required.
 
 ## Podcast Hosting Platforms
 
@@ -46,6 +47,7 @@
 ## Promotion and Marketing Tools
 
 - **[Canva](https://www.canva.com/)** - Create podcast cover art and promotional graphics.
+- [Caption Proof](https://proofwork-desk.pages.dev/captions/) - Browser-based SRT caption editor for reviewing and correcting recurring guest names and terminology cue by cue while preserving original timestamps, with an optional offline batch edition for multiple files.
 - **[Headliner](https://www.headliner.app/)** - Create audiograms and shareable video clips from your episodes.
 - **[Buffer](https://buffer.com/)** - Schedule social media posts to promote your podcast.
 - **[Aweber](https://www.aweber.com/)** - An email marketing platform for engaging your audience.
