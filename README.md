@@ -35,6 +35,7 @@
 - [Reaper](https://www.reaper.fm/) — A versatile digital audio workstation for recording and editing.
 - [Hindenburg Journalist](https://hindenburg.com/) — A podcasting-specific audio editing tool.
 - [PodWrangle](https://podwrangle.com/) — Free browser-based podcast tools for recording, waveform trimming, noise removal, Whisper transcription, audio joining, and audio/video conversion, with local file processing and no account required.
+- [WhisperDesk](https://whisperdesk-five.vercel.app) — Local browser-based Whisper audio/video transcriber (WebGPU/WASM, zero uploads) with inline editing, SRT/VTT/Markdown export, and a free SRT/VTT cleaner tool.
 - [Cuefold Studio](https://payhip.com/getcuefold) – Local browser-based tool for selecting and exporting short video podcast clips with captions, SRT subtitles, and vertical or original framing.
 
 ## Podcast Hosting Platforms
