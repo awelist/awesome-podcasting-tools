@@ -36,6 +36,8 @@
 - [Hindenburg Journalist](https://hindenburg.com/) — A podcasting-specific audio editing tool.
 - [PodWrangle](https://podwrangle.com/) — Free browser-based podcast tools for recording, waveform trimming, noise removal, Whisper transcription, audio joining, and audio/video conversion, with local file processing and no account required.
 - [Cuefold Studio](https://payhip.com/getcuefold) – Local browser-based tool for selecting and exporting short video podcast clips with captions, SRT subtitles, and vertical or original framing.
+- [ScriptCut](https://scriptcut.io/) – Paper-edit workspace for reviewing interview transcripts, selecting and arranging timecoded passages across recordings, collaborating on episode structure, and exporting editorial timelines to professional video editing software.
+- [Link in Seconds](https://linkinseconds.com/audio-to-link) – Browser-based audio recorder and sharing tool for recording voice notes, trimming audio, uploading existing recordings, and sharing them through browser-playable links.
 
 ## Podcast Hosting Platforms
 
